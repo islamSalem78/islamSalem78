@@ -146,7 +146,6 @@ I publish vulnerability write-ups, incident investigations, CTF solutions and se
 | :--- | :--- | :---: |
 | [Cyber Incident Files #001 — MGM Resorts Cyberattack (2023)](https://isv0x1.medium.com/cyber-incident-files-001-mgm-resorts-cyberattack-2023-from-help-desk-social-engineering-to-da5fcc0f0234) | Incident investigation | Dec 20, 2026 |
 | [From a Broken Rating Dropdown to Root: Chaining SQLite SQL Injection into RCE](https://isv0x1.medium.com/from-a-broken-rating-dropdown-to-root-chaining-sqlite-sql-injection-into-rce-ieee-jordan-5c84b6011eed) | SQL injection → RCE | Dec 18, 2026 |
-| [Pentesting 101: A Hands-On Walkthrough of Metasploitable2 with Nmap, Metasploit, John & Wireshark](https://isv0x1.medium.com/pentesting-101-a-hands-on-walkthrough-of-metasploitable2-with-nmap-metasploit-john-wireshark-6e7b993b5f9c) | Pentesting walkthrough | Dec 17, 2026 |
 | [One Exposed API Key, 680 AWS Accounts: A Deep Dive into a Critical Bug Bounty Finding](https://isv0x1.medium.com/one-exposed-api-key-680-aws-accounts-a-deep-dive-into-a-critical-bug-bounty-finding-d2cddc42d606) | Bug bounty deep dive | Dec 14, 2026 |
 | [XSS Explained: From a Simple alert(1) to Real-World Impact](https://isv0x1.medium.com/xss-explained-from-a-simple-alert-1-to-real-world-impact-cves-21c95cbb5cbe) | Web security | Nov 20, 2026 |
 | [TOFU Bypass in a Browser RDP Client — CVSS 5.9](https://isv0x1.medium.com/tofu-bypass-in-one-of-open-source-project-browser-rdp-client-cvss-5-9-medium-7296e1e1283d) | Vulnerability research | Nov 18, 2026 |
