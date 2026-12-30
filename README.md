@@ -1,4 +1,4 @@
-````markdown
+
 <!-- ====================================================== -->
 <!-- ISV0x1 | OFFENSIVE SECURITY PROFILE                    -->
 <!-- Red Team Identity | Black / Crimson / Electric Blue    -->
